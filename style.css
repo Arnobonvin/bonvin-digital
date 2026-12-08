@@ -2,450 +2,272 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
     background: #0B1425;
-    color: #FFFFFF;
+    color: white;
+    line-height: 1.7;
 }
 
-/* MENU */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
 
 header {
+    background: #080F1C;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #2675F5;
+}
+
+.header-content {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
-    background: #080F1D;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 .logo {
     font-size: 23px;
     font-weight: bold;
-    letter-spacing: 1px;
+    color: white;
+    text-decoration: none;
 }
 
 .logo span {
     color: #2675F5;
 }
 
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 25px;
-    transition: 0.3s;
+    font-size: 14px;
 }
 
 nav a:hover {
     color: #2675F5;
 }
 
-/* ACCUEIL */
+.languages {
+    display: flex;
+    gap: 6px;
+}
+
+.languages button {
+    background: transparent;
+    color: white;
+    border: 1px solid #2675F5;
+    border-radius: 6px;
+    padding: 7px 9px;
+    cursor: pointer;
+}
+
+.languages button:hover,
+.languages button.active {
+    background: #2675F5;
+}
 
 .hero {
     min-height: 650px;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 60px 20px;
-    background: radial-gradient(circle, #142B50, #0B1425 65%);
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(rgba(5, 12, 25, 0.70), rgba(5, 12, 25, 0.85)),
+        url("montagne.jpg") center / cover no-repeat fixed;
 }
 
-.subtitle {
-    color: #2675F5;
+.hero-content {
+    max-width: 800px;
+}
+
+.eyebrow {
+    color: #4C91FF;
     letter-spacing: 5px;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: 65px;
+    font-size: clamp(35px, 6vw, 65px);
     line-height: 1.2;
     margin-bottom: 25px;
 }
 
-.hero h1 span {
-    color: #2675F5;
-}
-
-.description {
-    max-width: 600px;
-    color: #B8C3D6;
+.hero p {
     font-size: 18px;
-    line-height: 1.7;
-    margin-bottom: 35px;
+    margin-bottom: 30px;
 }
-
-/* BOUTONS */
 
 .button {
     display: inline-block;
     background: #2675F5;
     color: white;
-    padding: 16px 30px;
-    border-radius: 6px;
+    padding: 14px 25px;
+    border-radius: 8px;
     text-decoration: none;
     font-weight: bold;
+    border: none;
+    cursor: pointer;
     transition: 0.3s;
 }
 
 .button:hover {
-    background: #FFFFFF;
-    color: #0B1425;
-    transform: translateY(-4px);
+    background: #1256C5;
+    transform: translateY(-3px);
 }
 
-/* SERVICES */
-
-.services {
-    padding: 100px 8%;
+.section {
+    padding-top: 85px;
+    padding-bottom: 85px;
     text-align: center;
 }
 
-h2 {
+.section h2 {
     font-size: 36px;
-    margin-bottom: 45px;
-}
-
-.service-container {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
-}
-
-.service-card {
-    background: #121F35;
-    padding: 35px 20px;
-    border: 1px solid #20385C;
-    border-radius: 12px;
-    transition: 0.3s;
-}
-
-.service-card:hover {
-    transform: translateY(-8px);
-    border-color: #2675F5;
-    box-shadow: 0 10px 35px #2675F530;
-}
-
-.service-card h3 {
-    color: #2675F5;
     margin-bottom: 15px;
 }
 
-.service-card p {
-    color: #B8C3D6;
-    line-height: 1.6;
+.section-intro {
+    color: #B7C5DA;
+    margin-bottom: 40px;
 }
 
-/* A PROPOS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #111F35;
+    padding: 30px 22px;
+    border: 1px solid #233B60;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #2675F5;
+}
+
+.card h3 {
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.card p {
+    color: #C2CEE0;
+}
+
+.icon {
+    font-size: 35px;
+}
 
 .about {
-    padding: 100px 15%;
-    text-align: center;
-    background: #101D31;
+    background: #101E34;
 }
 
 .about p {
-    color: #B8C3D6;
-    font-size: 18px;
-    line-height: 1.8;
+    max-width: 800px;
+    margin: 20px auto;
+    color: #C2CEE0;
 }
 
-/* CONTACT */
-
-.contact {
-    padding: 100px 20px;
-    text-align: center;
-}
-
-.contact p {
-    color: #B8C3D6;
-    margin-bottom: 30px;
-}
-
-/* FOOTER */
-
-footer {
-    background: #080F1D;
-    text-align: center;
-    padding: 30px;
-    color: #8291A9;
-    line-height: 2;
-}
-
-/* TELEPHONE ET TABLETTE */
-
-@media (max-width: 900px) {
-    .service-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero h1 {
-        font-size: 48px;
-    }
-}
-
-@media (max-width: 600px) {
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    nav a {
-        margin: 0;
-    }
-
-    .service-container {
-        grid-template-columns: 1fr;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
-}.nav-button {
-    background: #2675F5;
-    padding: 12px 22px;
-    border-radius: 6px;
+.slogan {
+    color: #4C91FF !important;
+    font-size: 23px;
     font-weight: bold;
-}
-
-nav .nav-button:hover {
-    background: white;
-    color: #0B1425;
-}/* FORMULAIRE */
-
-.contact-buttons {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-}
-
-.contact-buttons .button,
-.contact-buttons .whatsapp-button {
-    width: 220px;
-    height: 55px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0;
-    box-sizing: border-box;
-    transform: none;
-}
-
-.contact-form form {
-    max-width: 600px;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-}
-
-.contact-form input,
-.contact-form select,
-.contact-form textarea {
-    padding: 16px;
-    border: 1px solid #20385C;
-    border-radius: 6px;
-    background: #0B1425;
-    color: white;
-    font-size: 16px;
-}
-
-.contact-form textarea {
-    min-height: 150px;
-    resize: vertical;
-}
-
-.contact-form button {
-    padding: 16px;
-    background: #2675F5;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-}/* ANIMATIONS */
-
-.reveal {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
-
-.reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-}/* CORRECTION DESIGN TARIFS */
-
-.pricing {
-    padding: 100px 8%;
-    text-align: center;
-    background: #101D31;
-}
-
-.pricing h2 {
-    margin-bottom: 45px;
-}
-
-.pricing-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    max-width: 1200px;
-    margin: auto;
-}
-
-.price-card {
-    background: #0B1425;
-    padding: 35px 20px;
-    border: 1px solid #20385C;
-    border-radius: 12px;
-    transition: 0.3s;
-}
-
-.price-card:hover {
-    transform: translateY(-8px);
-    border-color: #2675F5;
-    box-shadow: 0 10px 35px #2675F530;
-}
-
-.price-card h3 {
-    margin-bottom: 20px;
 }
 
 .price {
-    color: #2675F5;
+    color: #4C91FF !important;
     font-size: 23px;
     font-weight: bold;
-    margin-bottom: 20px;
+    margin: 15px 0;
 }
 
-.featured {
-    border: 2px solid #2675F5;
+.price-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
-@media (max-width: 900px) {
-    .pricing-container {
-        grid-template-columns: repeat(2, 1fr);
+.contact {
+    background: #101E34;
+}
+
+.contact p {
+    max-width: 650px;
+    margin: 15px auto;
+}
+
+.contact-buttons {
+    margin-top: 30px;
+}
+
+.email {
+    color: #4C91FF;
+}
+
+footer {
+    background: #080F1C;
+    padding: 25px;
+    text-align: center;
+    color: #AAB8CC;
+    border-top: 1px solid #233B60;
+}
+
+@media (max-width: 850px) {
+    .header-content {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
     }
 }
 
 @media (max-width: 600px) {
-    .pricing-container {
-        grid-template-columns: 1fr;
+    nav {
+        gap: 12px;
     }
-}/* BOUTON WHATSAPP */
 
-.whatsapp-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    margin-top: 20px;
-    padding: 12px 20px;
-    background: #25D366;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 8px;
-    transition: 0.3s;
-}
+    nav a {
+        font-size: 13px;
+    }
 
-.whatsapp-button img {
-    width: 22px;
-    height: 22px;
-}
+    .hero {
+        min-height: 550px;
+        background-attachment: scroll;
+    }
 
-.whatsapp-button:hover {
-    background: #1DA851;
-    transform: translateY(-3px);
-}.contact a {
-    vertical-align: middle;
-}
+    .section h2 {
+        font-size: 29px;
+    }
 
-.whatsapp-button {
-    position: relative;
-    top: 5px;
-}uttons {
-    display: flex;
-    align-items: center;
- justify-content: center;
-    gap: 12px;
-}
-
-.contact-buttons a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0;
-    height: 64px;
-    box-sizing: border-box;
-}
-
-.whatsapp-button img {
-    width: 22px;
-    height: 22px;
-}.contact-buttons {
-    display: flex !important;
-    align-items: center !important;
-    gap: 15px;
-}
-
-.contact-buttons .button,
-.contact-buttons .whatsapp-button {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    height: 55px !important;
-    min-height: 55px !important;
-    padding: 0 22px !important;
-    margin: 0 !important;
-    box-sizing: border-box !important;
-    vertical-align: middle;
-    line-height: 1 !important;
-}
-
-.contact-buttons .whatsapp-button img {
-    width: 22px;
-    height: 22px;
-}.hero {
-    background-image:
-        linear-gradient(
-            to right,
-            rgba(11, 20, 37, 0.95),
-            rgba(11, 20, 37, 0.35)
-        ),
-        url("montagne.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    min-height: 600px;
-    display: flex;
-    align-items: center;
-    padding: 80px 8%;
-}body {
-    background-image:
-        linear-gradient(
-            rgba(11, 20, 37, 0.75),
-            rgba(11, 20, 37, 0.85)
-        ),
-        url("montagne.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+    .languages {
+        justify-content: center;
+    }
 }
