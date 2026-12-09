@@ -1,165 +1,151 @@
 const translations = {
 
     fr: {
-        nav_home: "Accueil",
-        nav_services: "Services",
-        nav_about: "À propos",
-        nav_prices: "Tarifs",
-        nav_contact: "Contact",
+        home: "Accueil",
+        services: "Nos services",
+        about: "À propos",
+        prices: "Tarifs",
+        contact: "Contact",
 
-        hero_title: "Votre vision. Notre innovation.",
-        hero_text: "Nous créons des sites Internet modernes, élégants et professionnels pour développer votre présence en ligne.",
-        hero_button: "Découvrir nos services",
+        heroTitle: "Votre vision. Notre innovation.",
+        heroText: "Création de sites Internet modernes, élégants et professionnels.",
+        discover: "Découvrir nos services",
 
-        services_title: "Nos services",
-        services_intro: "Des solutions digitales adaptées à vos besoins.",
+        servicesTitle: "Nos services",
+        servicesIntro: "Des solutions digitales adaptées à vos besoins.",
 
-        service1_title: "Site vitrine",
-        service1_text: "Un site élégant pour présenter votre entreprise et vos activités.",
-        service2_title: "Site professionnel",
-        service2_text: "Une présence en ligne complète et adaptée à votre entreprise.",
-        service3_title: "Refonte de site",
-        service3_text: "Modernisez votre site existant avec un nouveau design.",
-        service4_title: "Maintenance",
-        service4_text: "Gardez votre site à jour et entretenu.",
+        service1: "Création de sites vitrines",
+        service1Text: "Présentez votre entreprise avec un site moderne et professionnel.",
+        service2: "Sites professionnels",
+        service2Text: "Développez votre présence en ligne avec un site adapté à vos besoins.",
+        service3: "Refonte de sites",
+        service3Text: "Modernisez votre site existant avec un nouveau design.",
+        service4: "Maintenance",
+        service4Text: "Gardez votre site à jour et entretenu.",
 
-        about_title: "À propos de BONVIN DIGITAL",
-        about_text: "BONVIN DIGITAL est un projet spécialisé dans la création et la modernisation de sites Internet professionnels. Notre ambition est de proposer des solutions digitales modernes, élégantes et adaptées aux besoins de chaque client.",
+        aboutTitle: "À propos de BONVIN DIGITAL",
+        aboutText: "BONVIN DIGITAL accompagne les entreprises, indépendants et entrepreneurs dans la création et la modernisation de leur présence en ligne. Notre objectif est de proposer des solutions digitales modernes, élégantes et adaptées à chaque projet.",
         slogan: "Votre vision. Notre innovation.",
 
-        prices_title: "Nos tarifs",
-        prices_intro: "Des prestations adaptées à vos projets.",
-        price1_title: "Site vitrine",
-        price1_text: "Présentation professionnelle de votre activité.",
-        price2_title: "Site professionnel",
-        price2_text: "Un site complet adapté à vos besoins.",
-        price3_title: "Refonte",
-        price3_text: "Modernisation de votre site Internet.",
-        price4_title: "Maintenance Standard",
-        price4_text: "Entretien régulier de votre site.",
-        price5_title: "Maintenance Premium",
-        price5_text: "Accompagnement et maintenance avancée.",
-        from: "À partir de",
+        pricesTitle: "Nos tarifs",
+        pricesIntro: "Des prestations adaptées à vos projets.",
+        price1: "Site vitrine",
+        price2: "Site professionnel",
+        price3: "Refonte",
+        price4: "Maintenance Standard",
+        price5: "Maintenance Premium",
+        starting: "À partir de 500 CHF",
 
-        contact_title: "Parlons de votre projet",
-        contact_text: "Vous souhaitez créer un site Internet ? Contactez-nous pour discuter de votre projet.",
-        email_button: "Nous contacter par e-mail",
+        contactTitle: "Parlons de votre projet",
+        contactText: "Vous souhaitez créer un site Internet ? Contactez-nous pour discuter de votre projet.",
+        emailButton: "Nous contacter par e-mail",
 
         rights: "Tous droits réservés.",
-        footer_slogan: "Votre vision. Notre innovation."
+        footerSlogan: "Votre vision. Notre innovation."
     },
 
     en: {
-        nav_home: "Home",
-        nav_services: "Services",
-        nav_about: "About",
-        nav_prices: "Pricing",
-        nav_contact: "Contact",
+        home: "Home",
+        services: "Services",
+        about: "About",
+        prices: "Pricing",
+        contact: "Contact",
 
-        hero_title: "Your vision. Our innovation.",
-        hero_text: "We create modern, elegant and professional websites to grow your online presence.",
-        hero_button: "Discover our services",
+        heroTitle: "Your vision. Our innovation.",
+        heroText: "Creating modern, elegant and professional websites.",
+        discover: "Discover our services",
 
-        services_title: "Our services",
-        services_intro: "Digital solutions tailored to your needs.",
+        servicesTitle: "Our services",
+        servicesIntro: "Digital solutions tailored to your needs.",
 
-        service1_title: "Showcase website",
-        service1_text: "An elegant website to present your business and activities.",
-        service2_title: "Professional website",
-        service2_text: "A complete online presence tailored to your business.",
-        service3_title: "Website redesign",
-        service3_text: "Modernise your existing website with a new design.",
-        service4_title: "Maintenance",
-        service4_text: "Keep your website updated and maintained.",
+        service1: "Showcase websites",
+        service1Text: "Present your business with a modern and professional website.",
+        service2: "Professional websites",
+        service2Text: "Grow your online presence with a website tailored to your needs.",
+        service3: "Website redesign",
+        service3Text: "Modernise your existing website with a new design.",
+        service4: "Maintenance",
+        service4Text: "Keep your website updated and maintained.",
 
-        about_title: "About BONVIN DIGITAL",
-        about_text: "BONVIN DIGITAL specialises in creating and modernising professional websites. Our ambition is to provide modern, elegant digital solutions tailored to every client's needs.",
+        aboutTitle: "About BONVIN DIGITAL",
+        aboutText: "BONVIN DIGITAL helps businesses, freelancers and entrepreneurs create and modernise their online presence. Our goal is to provide modern, elegant digital solutions tailored to every project.",
         slogan: "Your vision. Our innovation.",
 
-        prices_title: "Our pricing",
-        prices_intro: "Services tailored to your projects.",
-        price1_title: "Showcase website",
-        price1_text: "Professional presentation of your business.",
-        price2_title: "Professional website",
-        price2_text: "A complete website tailored to your needs.",
-        price3_title: "Redesign",
-        price3_text: "Modernisation of your website.",
-        price4_title: "Standard maintenance",
-        price4_text: "Regular website maintenance.",
-        price5_title: "Premium maintenance",
-        price5_text: "Advanced support and maintenance.",
-        from: "Starting at",
+        pricesTitle: "Our pricing",
+        pricesIntro: "Services tailored to your projects.",
+        price1: "Showcase website",
+        price2: "Professional website",
+        price3: "Redesign",
+        price4: "Standard maintenance",
+        price5: "Premium maintenance",
+        starting: "Starting at CHF 500",
 
-        contact_title: "Let's discuss your project",
-        contact_text: "Want to create a website? Contact us to discuss your project.",
-        email_button: "Contact us by email",
+        contactTitle: "Let's discuss your project",
+        contactText: "Would you like a website? Contact us to discuss your project.",
+        emailButton: "Contact us by email",
 
         rights: "All rights reserved.",
-        footer_slogan: "Your vision. Our innovation."
+        footerSlogan: "Your vision. Our innovation."
     },
 
     de: {
-        nav_home: "Startseite",
-        nav_services: "Leistungen",
-        nav_about: "Über uns",
-        nav_prices: "Preise",
-        nav_contact: "Kontakt",
+        home: "Startseite",
+        services: "Leistungen",
+        about: "Über uns",
+        prices: "Preise",
+        contact: "Kontakt",
 
-        hero_title: "Ihre Vision. Unsere Innovation.",
-        hero_text: "Wir erstellen moderne, elegante und professionelle Websites, um Ihre Online-Präsenz zu stärken.",
-        hero_button: "Unsere Leistungen entdecken",
+        heroTitle: "Ihre Vision. Unsere Innovation.",
+        heroText: "Erstellung moderner, eleganter und professioneller Websites.",
+        discover: "Unsere Leistungen entdecken",
 
-        services_title: "Unsere Leistungen",
-        services_intro: "Digitale Lösungen, die auf Ihre Bedürfnisse zugeschnitten sind.",
+        servicesTitle: "Unsere Leistungen",
+        servicesIntro: "Digitale Lösungen, die auf Ihre Bedürfnisse zugeschnitten sind.",
 
-        service1_title: "Unternehmenswebsite",
-        service1_text: "Eine elegante Website zur Präsentation Ihres Unternehmens.",
-        service2_title: "Professionelle Website",
-        service2_text: "Ein umfassender Online-Auftritt für Ihr Unternehmen.",
-        service3_title: "Website-Neugestaltung",
-        service3_text: "Modernisieren Sie Ihre bestehende Website mit einem neuen Design.",
-        service4_title: "Wartung",
-        service4_text: "Halten Sie Ihre Website aktuell und gepflegt.",
+        service1: "Unternehmenswebsites",
+        service1Text: "Präsentieren Sie Ihr Unternehmen mit einer modernen und professionellen Website.",
+        service2: "Professionelle Websites",
+        service2Text: "Stärken Sie Ihre Online-Präsenz mit einer Website nach Ihren Bedürfnissen.",
+        service3: "Website-Neugestaltung",
+        service3Text: "Modernisieren Sie Ihre bestehende Website mit einem neuen Design.",
+        service4: "Wartung",
+        service4Text: "Halten Sie Ihre Website aktuell und gepflegt.",
 
-        about_title: "Über BONVIN DIGITAL",
-        about_text: "BONVIN DIGITAL ist auf die Erstellung und Modernisierung professioneller Websites spezialisiert. Unser Ziel sind moderne, elegante digitale Lösungen, die auf die Bedürfnisse jedes Kunden zugeschnitten sind.",
+        aboutTitle: "Über BONVIN DIGITAL",
+        aboutText: "BONVIN DIGITAL unterstützt Unternehmen, Selbstständige und Unternehmer bei der Erstellung und Modernisierung ihrer Online-Präsenz. Unser Ziel sind moderne, elegante digitale Lösungen, die auf jedes Projekt zugeschnitten sind.",
         slogan: "Ihre Vision. Unsere Innovation.",
 
-        prices_title: "Unsere Preise",
-        prices_intro: "Leistungen passend zu Ihren Projekten.",
-        price1_title: "Unternehmenswebsite",
-        price1_text: "Professionelle Präsentation Ihres Unternehmens.",
-        price2_title: "Professionelle Website",
-        price2_text: "Eine vollständige Website nach Ihren Bedürfnissen.",
-        price3_title: "Neugestaltung",
-        price3_text: "Modernisierung Ihrer Website.",
-        price4_title: "Standard-Wartung",
-        price4_text: "Regelmässige Pflege Ihrer Website.",
-        price5_title: "Premium-Wartung",
-        price5_text: "Erweiterte Betreuung und Wartung.",
-        from: "Ab",
+        pricesTitle: "Unsere Preise",
+        pricesIntro: "Leistungen passend zu Ihren Projekten.",
+        price1: "Unternehmenswebsite",
+        price2: "Professionelle Website",
+        price3: "Neugestaltung",
+        price4: "Standard-Wartung",
+        price5: "Premium-Wartung",
+        starting: "Ab CHF 500",
 
-        contact_title: "Sprechen wir über Ihr Projekt",
-        contact_text: "Möchten Sie eine Website erstellen lassen? Kontaktieren Sie uns.",
-        email_button: "Kontakt per E-Mail",
+        contactTitle: "Sprechen wir über Ihr Projekt",
+        contactText: "Möchten Sie eine Website erstellen lassen? Kontaktieren Sie uns.",
+        emailButton: "Kontakt per E-Mail",
 
         rights: "Alle Rechte vorbehalten.",
-        footer_slogan: "Ihre Vision. Unsere Innovation."
+        footerSlogan: "Ihre Vision. Unsere Innovation."
     }
+
 };
 
 function changeLanguage(language) {
 
-    const selectedTranslations = translations[language];
+    const selected = translations[language];
 
-    if (!selectedTranslations) return;
+    if (!selected) return;
 
     document.querySelectorAll("[data-i18n]").forEach(element => {
 
-        const key = element.getAttribute("data-i18n");
+        const key = element.dataset.i18n;
 
-        if (selectedTranslations[key]) {
-            element.textContent = selectedTranslations[key];
+        if (selected[key]) {
+            element.textContent = selected[key];
         }
 
     });
@@ -168,12 +154,12 @@ function changeLanguage(language) {
 
     localStorage.setItem("bonvin-language", language);
 
-    document.querySelectorAll(".languages button").forEach(button => {
+    document.querySelectorAll(".language-selector button").forEach(button => {
         button.classList.remove("active");
     });
 
     const activeButton = document.querySelector(
-        `.languages button[onclick="changeLanguage('${language}')"]`
+        `.language-selector button[onclick="changeLanguage('${language}')"]`
     );
 
     if (activeButton) {
@@ -183,11 +169,9 @@ function changeLanguage(language) {
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    document.getElementById("year").textContent =
-        new Date().getFullYear();
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-    const savedLanguage =
-        localStorage.getItem("bonvin-language") || "fr";
+    const savedLanguage = localStorage.getItem("bonvin-language") || "fr";
 
     changeLanguage(savedLanguage);
 
