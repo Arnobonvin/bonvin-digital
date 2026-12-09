@@ -3,33 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>BONVIN DIGITAL | Création de sites Internet</title>
-
-    <meta name="description" content="BONVIN DIGITAL crée des sites Internet modernes et professionnels pour entreprises, indépendants et entrepreneurs.">
-
+    <title>BONVIN DIGITAL | Votre vision. Notre innovation.</title>
+    <meta name="description" content="BONVIN DIGITAL : création, refonte et maintenance de sites Internet professionnels.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <header>
-    <div class="container header-content">
+    <div class="header-container">
 
         <a href="#accueil" class="logo">
             BONVIN <span>DIGITAL</span>
         </a>
 
         <nav>
-            <a href="#accueil" data-i18n="nav_home">Accueil</a>
-            <a href="#services" data-i18n="nav_services">Services</a>
-            <a href="#about" data-i18n="nav_about">À propos</a>
-            <a href="#tarifs" data-i18n="nav_prices">Tarifs</a>
-            <a href="#contact" data-i18n="nav_contact">Contact</a>
+            <a href="#accueil" data-i18n="home">Accueil</a>
+            <a href="#services" data-i18n="services">Nos services</a>
+            <a href="#about" data-i18n="about">À propos</a>
+            <a href="#tarifs" data-i18n="prices">Tarifs</a>
+            <a href="#contact" data-i18n="contact">Contact</a>
         </nav>
 
-        <div class="languages">
-            <button onclick="changeLanguage('fr')">🇫🇷 FR</button>
+        <div class="language-selector">
+            <button onclick="changeLanguage('fr')" class="active">🇫🇷 FR</button>
             <button onclick="changeLanguage('en')">🇬🇧 EN</button>
             <button onclick="changeLanguage('de')">🇩🇪 DE</button>
         </div>
@@ -39,166 +36,169 @@
 
 <main>
 
-    <section id="accueil" class="hero">
-        <div class="hero-content">
+<section id="accueil" class="hero">
+    <div class="hero-content">
 
-            <p class="eyebrow">BONVIN DIGITAL</p>
+        <p class="eyebrow">BONVIN DIGITAL</p>
 
-            <h1 data-i18n="hero_title">
-                Votre vision. Notre innovation.
-            </h1>
+        <h1 data-i18n="heroTitle">
+            Votre vision. Notre innovation.
+        </h1>
 
-            <p data-i18n="hero_text">
-                Nous créons des sites Internet modernes, élégants et professionnels pour développer votre présence en ligne.
-            </p>
+        <p data-i18n="heroText">
+            Création de sites Internet modernes, élégants et professionnels.
+        </p>
 
-            <a href="#services" class="button" data-i18n="hero_button">
-                Découvrir nos services
-            </a>
+        <a href="#services" class="main-button" data-i18n="discover">
+            Découvrir nos services
+        </a>
 
-        </div>
-    </section>
+    </div>
+</section>
 
-    <section id="services" class="section container">
+<section id="services" class="section">
+    <div class="container">
 
-        <h2 data-i18n="services_title">Nos services</h2>
+        <h2 data-i18n="servicesTitle">Nos services</h2>
 
-        <p class="section-intro" data-i18n="services_intro">
+        <p class="section-description" data-i18n="servicesIntro">
             Des solutions digitales adaptées à vos besoins.
         </p>
 
         <div class="cards">
 
-            <article class="card">
+            <div class="card">
                 <div class="icon">🌐</div>
-                <h3 data-i18n="service1_title">Site vitrine</h3>
-                <p data-i18n="service1_text">
-                    Un site élégant pour présenter votre entreprise et vos activités.
+                <h3 data-i18n="service1">Création de sites vitrines</h3>
+                <p data-i18n="service1Text">
+                    Présentez votre entreprise avec un site moderne et professionnel.
                 </p>
-            </article>
+            </div>
 
-            <article class="card">
+            <div class="card">
                 <div class="icon">💻</div>
-                <h3 data-i18n="service2_title">Site professionnel</h3>
-                <p data-i18n="service2_text">
-                    Une présence en ligne complète et adaptée à votre entreprise.
+                <h3 data-i18n="service2">Sites professionnels</h3>
+                <p data-i18n="service2Text">
+                    Développez votre présence en ligne avec un site adapté à vos besoins.
                 </p>
-            </article>
+            </div>
 
-            <article class="card">
+            <div class="card">
                 <div class="icon">✨</div>
-                <h3 data-i18n="service3_title">Refonte de site</h3>
-                <p data-i18n="service3_text">
+                <h3 data-i18n="service3">Refonte de sites</h3>
+                <p data-i18n="service3Text">
                     Modernisez votre site existant avec un nouveau design.
                 </p>
-            </article>
+            </div>
 
-            <article class="card">
+            <div class="card">
                 <div class="icon">⚙️</div>
-                <h3 data-i18n="service4_title">Maintenance</h3>
-                <p data-i18n="service4_text">
+                <h3 data-i18n="service4">Maintenance</h3>
+                <p data-i18n="service4Text">
                     Gardez votre site à jour et entretenu.
                 </p>
-            </article>
+            </div>
 
         </div>
+    </div>
+</section>
 
-    </section>
+<section id="about" class="about section">
+    <div class="container">
 
-    <section id="about" class="section about">
+        <h2 data-i18n="aboutTitle">À propos de BONVIN DIGITAL</h2>
 
-        <div class="container">
+        <p data-i18n="aboutText">
+            BONVIN DIGITAL accompagne les entreprises, indépendants et entrepreneurs dans la création et la modernisation de leur présence en ligne. Notre objectif est de proposer des solutions digitales modernes, élégantes et adaptées à chaque projet.
+        </p>
 
-            <h2 data-i18n="about_title">À propos de BONVIN DIGITAL</h2>
+        <p class="slogan" data-i18n="slogan">
+            Votre vision. Notre innovation.
+        </p>
 
-            <p data-i18n="about_text">
-                BONVIN DIGITAL est un projet spécialisé dans la création et la modernisation de sites Internet professionnels. Notre ambition est de proposer des solutions digitales modernes, élégantes et adaptées aux besoins de chaque client.
-            </p>
+    </div>
+</section>
 
-            <p class="slogan" data-i18n="slogan">
-                Votre vision. Notre innovation.
-            </p>
+<section id="tarifs" class="section">
+    <div class="container">
 
-        </div>
+        <h2 data-i18n="pricesTitle">Nos tarifs</h2>
 
-    </section>
-
-    <section id="tarifs" class="section container">
-
-        <h2 data-i18n="prices_title">Nos tarifs</h2>
-
-        <p class="section-intro" data-i18n="prices_intro">
+        <p class="section-description" data-i18n="pricesIntro">
             Des prestations adaptées à vos projets.
         </p>
 
         <div class="cards">
 
-            <article class="card price-card">
-                <h3 data-i18n="price1_title">Site vitrine</h3>
+            <div class="card price-card">
+                <h3 data-i18n="price1">Site vitrine</h3>
                 <p class="price">1'000 – 2'000 CHF</p>
-                <p data-i18n="price1_text">Présentation professionnelle de votre activité.</p>
-            </article>
-
-            <article class="card price-card">
-                <h3 data-i18n="price2_title">Site professionnel</h3>
-                <p class="price">2'000 – 4'000 CHF</p>
-                <p data-i18n="price2_text">Un site complet adapté à vos besoins.</p>
-            </article>
-
-            <article class="card price-card">
-                <h3 data-i18n="price3_title">Refonte</h3>
-                <p class="price" data-i18n="from">À partir de</p>
-                <p class="price">500 CHF</p>
-                <p data-i18n="price3_text">Modernisation de votre site Internet.</p>
-            </article>
-
-            <article class="card price-card">
-                <h3 data-i18n="price4_title">Maintenance Standard</h3>
-                <p class="price">200 CHF / mois</p>
-                <p data-i18n="price4_text">Entretien régulier de votre site.</p>
-            </article>
-
-            <article class="card price-card">
-                <h3 data-i18n="price5_title">Maintenance Premium</h3>
-                <p class="price">500 CHF / mois</p>
-                <p data-i18n="price5_text">Accompagnement et maintenance avancée.</p>
-            </article>
-
-        </div>
-
-    </section>
-
-    <section id="contact" class="section contact">
-
-        <div class="container">
-
-            <h2 data-i18n="contact_title">Parlons de votre projet</h2>
-
-            <p data-i18n="contact_text">
-                Vous souhaitez créer un site Internet ? Contactez-nous pour discuter de votre projet.
-            </p>
-
-            <div class="contact-buttons">
-
-                <a class="button" href="mailto:info.bonvindigital@gmail.com">
-                    ✉️ <span data-i18n="email_button">Nous contacter par e-mail</span>
-                </a>
-
             </div>
 
-            <p class="email">
-                info.bonvindigital@gmail.com
-            </p>
+            <div class="card price-card">
+                <h3 data-i18n="price2">Site professionnel</h3>
+                <p class="price">2'000 – 4'000 CHF</p>
+            </div>
+
+            <div class="card price-card">
+                <h3 data-i18n="price3">Refonte</h3>
+                <p class="price" data-i18n="starting">À partir de 500 CHF</p>
+            </div>
+
+            <div class="card price-card">
+                <h3 data-i18n="price4">Maintenance Standard</h3>
+                <p class="price">200 CHF / mois</p>
+            </div>
+
+            <div class="card price-card">
+                <h3 data-i18n="price5">Maintenance Premium</h3>
+                <p class="price">500 CHF / mois</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact section">
+    <div class="container">
+
+        <h2 data-i18n="contactTitle">Parlons de votre projet</h2>
+
+        <p data-i18n="contactText">
+            Vous souhaitez créer un site Internet ? Contactez-nous pour discuter de votre projet.
+        </p>
+
+        <div class="contact-buttons">
+
+            <a class="email-button" href="mailto:info.bonvindigital@gmail.com">
+                ✉️ <span data-i18n="emailButton">Nous contacter par e-mail</span>
+            </a>
+
+            <!-- Remplace TONNUMERO par ton numéro WhatsApp au format international -->
+            <a class="whatsapp-button"
+               href="https://wa.me/TONNUMERO"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path fill="currentColor" d="M16 .8A15.1 15.1 0 0 0 3 23.6L.9 31l7.6-2A15.2 15.2 0 1 0 16 .8Zm0 27.6c-2.3 0-4.5-.6-6.4-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.4 12.4 0 1 1 16 28.4Zm6.8-9.3c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.2 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.7c.2.2 2.6 4 6.3 5.5.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5Z"/>
+                </svg>
+
+                WhatsApp
+            </a>
 
         </div>
 
-    </section>
+        <p class="email-address">info.bonvindigital@gmail.com</p>
+
+    </div>
+</section>
 
 </main>
 
 <footer>
     <p>© <span id="year"></span> BONVIN DIGITAL. <span data-i18n="rights">Tous droits réservés.</span></p>
-    <p data-i18n="footer_slogan">Votre vision. Notre innovation.</p>
+    <p data-i18n="footerSlogan">Votre vision. Notre innovation.</p>
 </footer>
 
 <script src="script.js"></script>
