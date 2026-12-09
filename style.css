@@ -6,7 +6,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 100px;
+    scroll-padding-top: 110px;
 }
 
 body {
@@ -22,11 +22,11 @@ body {
     margin: auto;
 }
 
-/* HEADER */
+/* MENU */
 
 header {
     background: #080F1C;
-    padding: 16px 0;
+    padding: 18px 0;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -40,16 +40,15 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 25px;
     flex-wrap: wrap;
 }
 
 .logo {
     color: white;
     text-decoration: none;
-    font-size: 23px;
+    font-size: 25px;
     font-weight: bold;
-    letter-spacing: 1px;
 }
 
 .logo span {
@@ -60,13 +59,12 @@ nav {
     display: flex;
     align-items: center;
     gap: 22px;
-    flex-wrap: wrap;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 15px;
     transition: 0.3s;
 }
 
@@ -74,28 +72,30 @@ nav a:hover {
     color: #2675F5;
 }
 
-/* LANGUES */
+/* BOUTONS DE LANGUE */
 
 .language-selector {
     display: flex;
-    gap: 7px;
+    align-items: center;
+    gap: 8px;
 }
 
 .language-selector button {
-    color: white;
-    background: #111F35;
-    border: 1px solid #2675F5;
-    padding: 8px 11px;
-    border-radius: 7px;
-    cursor: pointer;
+    background: #111F35 !important;
+    color: white !important;
+    border: 1px solid #2675F5 !important;
+    padding: 9px 12px !important;
+    border-radius: 7px !important;
+    font-size: 14px;
     font-weight: bold;
+    cursor: pointer;
     transition: 0.3s;
 }
 
 .language-selector button:hover,
 .language-selector button.active {
-    background: #2675F5;
-    box-shadow: 0 0 12px rgba(38, 117, 245, 0.35);
+    background: #2675F5 !important;
+    box-shadow: 0 0 12px rgba(38,117,245,0.4);
 }
 
 /* ACCUEIL */
@@ -109,7 +109,7 @@ nav a:hover {
     padding: 80px 20px;
 
     background:
-        linear-gradient(rgba(5, 12, 25, 0.58), rgba(5, 12, 25, 0.78)),
+        linear-gradient(rgba(5,12,25,0.58), rgba(5,12,25,0.78)),
         url("montagne.jpg") center center / cover no-repeat fixed;
 }
 
@@ -136,19 +136,24 @@ nav a:hover {
     margin-bottom: 35px;
 }
 
+/* BOUTON PRINCIPAL */
+
 .main-button {
-    display: inline-block;
-    padding: 15px 30px;
-    color: white;
-    background: #2675F5;
-    text-decoration: none;
-    border-radius: 8px;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 30px !important;
+    color: white !important;
+    background: #2675F5 !important;
+    text-decoration: none !important;
+    border-radius: 8px !important;
     font-weight: bold;
+    border: none;
     transition: 0.3s;
 }
 
 .main-button:hover {
-    background: #1256C5;
+    background: #1256C5 !important;
     transform: translateY(-3px);
 }
 
@@ -175,21 +180,22 @@ nav a:hover {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 25px;
-    margin-top: 40px;
+    margin: 40px auto 0;
+    width: 90%;
+    max-width: 1500px;
 }
 
 .card {
     background: #111F35;
     border: 1px solid #233B60;
     border-radius: 13px;
-    padding: 30px 22px;
+    padding: 35px 25px;
     transition: 0.3s;
 }
 
 .card:hover {
     transform: translateY(-7px);
     border-color: #2675F5;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
 .icon {
@@ -261,43 +267,56 @@ nav a:hover {
     margin-top: 30px;
 }
 
-.email-button,
-.whatsapp-button {
+/* BOUTON EMAIL */
+
+.email-button {
     width: 250px;
     min-height: 55px;
-    display: flex;
+    display: flex !important;
     align-items: center;
     justify-content: center;
     gap: 10px;
-    border-radius: 8px;
-    color: white;
-    text-decoration: none;
+    background: #2675F5 !important;
+    color: white !important;
+    text-decoration: none !important;
+    border-radius: 8px !important;
     font-weight: bold;
     transition: 0.3s;
 }
 
-.email-button {
-    background: #2675F5;
-}
-
 .email-button:hover {
-    background: #1256C5;
+    background: #1256C5 !important;
     transform: translateY(-3px);
 }
 
+/* BOUTON WHATSAPP */
+
 .whatsapp-button {
-    background: #128C7E;
+    width: 250px;
+    min-height: 55px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #128C7E !important;
+    color: white !important;
+    text-decoration: none !important;
+    border-radius: 8px !important;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .whatsapp-button:hover {
-    background: #075E54;
+    background: #075E54 !important;
     transform: translateY(-3px);
 }
 
 .whatsapp-button svg {
-    width: 23px;
-    height: 23px;
-    fill: currentColor;
+    width: 23px !important;
+    height: 23px !important;
+    max-width: 23px !important;
+    max-height: 23px !important;
+    flex-shrink: 0;
 }
 
 .email-address {
@@ -305,7 +324,7 @@ nav a:hover {
     margin-top: 25px !important;
 }
 
-/* FOOTER */
+/* PIED DE PAGE */
 
 footer {
     background: #080F1C;
@@ -328,6 +347,7 @@ footer p {
 
     nav {
         justify-content: center;
+        flex-wrap: wrap;
     }
 }
 
@@ -345,15 +365,15 @@ footer p {
         font-size: 29px;
     }
 
+    .header-container {
+        flex-direction: column;
+    }
+
     nav {
         gap: 13px;
     }
 
     nav a {
         font-size: 13px;
-    }
-
-    .logo {
-        font-size: 21px;
     }
 }
